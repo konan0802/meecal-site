@@ -1,0 +1,3 @@
+# main への取り込みはオーナーの承認が要る（konan0802/kirokal#1790）
+# 承認は App（kirokal-agent）ではなくオーナーだけが出せる
+* @konan0802
