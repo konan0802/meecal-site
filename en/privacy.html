@@ -22,11 +22,12 @@
 </head>
 <body>
 <h1>MeeCal Privacy Policy</h1>
-<p class="updated">Last updated: December 29, 2026</p>
-<p>This Privacy Policy explains how the MeeCal operations office ("we", "us") handles your information when you use the iOS app "MeeCal" (the "App"). It includes our <strong>Consumer Health Data Privacy Policy</strong> for residents of Washington, Nevada and other U.S. states (Section 9).</p>
+<p class="updated">Last updated: December 30, 2026</p>
+<p>This Privacy Policy explains how Yusuke Kominami ("we", "us") handles your information when you use the iOS app "MeeCal" (the "App"). It includes our <strong>Consumer Health Data Privacy Policy</strong> for residents of Washington, Nevada and other U.S. states (Section 9).</p>
 <h2>1. Who we are</h2>
 <ul>
-<li>Controller: MeeCal operations office (Japan) </li><!-- OWNER: legal entity name and registered address (GDPR/UK GDPR Art. 13 and MHMDA ask for the controller's identity and contact details). Fill in before publishing if one exists; otherwise keep the operations-office wording. -->
+<li>Controller: Yusuke Kominami (Japan), the seller of the App on the App Store.</li>
+<li>Person in charge of personal information protection (for users in Quebec, Canada, under Quebec's Act respecting the protection of personal information in the private sector): Yusuke Kominami, reachable at support@meecal.app</li>
 <li>Contact: support@meecal.app</li>
 <li>Availability: We offer the App in the United States, Canada, the United Kingdom and Australia. We do not offer it in the European Union.</li>
 <!-- OWNER: UK GDPR Art. 27 representative. AI assessment: needed because we serve people in the UK and process health data on an ongoing basis. Add a "UK representative: name, address, contact" line only after a representative is actually appointed. -->
@@ -50,7 +51,7 @@
 </ul>
 <p><strong>(4) Apple Health (HealthKit) data</strong> — <em>health data, only if you turn it on</em></p>
 <ul>
-<li>Read: weight, body fat percentage, height, biological sex, date of birth, and activity data used to estimate the calories you burn (steps and workouts)</li>
+<li>Read: weight, body fat percentage, height, biological sex, date of birth, and activity data used to estimate the calories you burn (steps and workouts). Nothing else is read from Apple Health</li>
 <li>Write: weight and body fat percentage you record in the App</li>
 </ul>
 <p><strong>(5) Conversations</strong></p>
@@ -114,15 +115,29 @@
 <table>
 <tr><th>Provider</th><th>Information</th><th>Purpose</th><th>Location</th></tr>
 <tr><td>Supabase, Inc. (database and sign-in)</td><td>Everything in Section 2</td><td>Store your data and sign you in. Data is encrypted in transit, and access is limited to you by row-level security</td><td>Tokyo, Japan (AWS ap-northeast-1)</td></tr>
-<tr><td>Google LLC — Gemini API (AI processing)</td><td>Your messages (and, in older versions of the App only, voice), photos of meals or nutrition labels (only when you send one; metadata such as location is removed on your device first), product names or product codes (JAN) used to look up official nutrition facts, the records needed to answer (meals, body composition, goals, estimated calories burned, etc.), and, once a day, your recent conversations and the list of things currently remembered, so the list can be updated (Section 3A)</td><td>Structuring your records (meals, body composition, edits), estimating meals from photos and reading nutrition labels, transcribing voice (older versions of the App only), looking up official nutrition facts for packaged foods, extracting and organizing what the App remembers (Section 3A), and part of the AI responses. We use the API under terms where Google does not use your data to train its models. Google keeps what is sent (including photos) for a limited period, currently up to 55 days according to its documentation, solely to detect abuse</td><td>United States and other countries where Google operates</td></tr>
+<tr><td>Google LLC — Gemini API (AI processing)</td><td>Your messages (and, in older versions of the App only, voice), photos of meals or nutrition labels (only when you send one; metadata such as location is removed on your device first), product names or product codes (JAN) used to look up official nutrition facts, the records needed to answer (meals, body composition, goals, estimated calories burned, etc.), and, once a day, your recent conversations and the list of things currently remembered, so the list can be updated (Section 3A)</td><td>Structuring your records (meals, body composition, edits), estimating meals from photos and reading nutrition labels, transcribing voice (older versions of the App only), looking up official nutrition facts for packaged foods, extracting and organizing what the App remembers (Section 3A), and part of the AI responses. We use the API under terms where Google does not use your data to train its models. For paid API use, Google keeps prompts and responses (including photos) only for a limited period, solely to detect and prevent abuse (Gemini API Additional Terms; see Section 5A)</td><td>United States and other countries where Google operates</td></tr>
 <tr><td>Open Food Facts (product database, non-profit association)</td><td>The product code (JAN) only. Sent from our server; no user identifier, device information, location or photo is attached</td><td>Get the nutrition facts of the product behind a scanned barcode. The data is provided under the ODbL licence</td><td>France and other countries where it operates</td></tr>
-<tr><td>OpenAI — transcription API (AI processing)</td><td>Your voice recording when you use voice input</td><td>Transcribing speech into text. Under OpenAI's API terms, data sent through the API is not used to train its models</td><td>United States</td></tr>
+<tr><td>OpenAI — transcription API (AI processing)</td><td>Your voice recording when you use voice input</td><td>Transcribing speech into text. Under OpenAI's API terms, data sent through the API is not used to train its models, and abuse-monitoring logs are kept for up to 30 days (Section 5A)</td><td>United States</td></tr>
 <tr><td>Anthropic PBC — Claude API (AI processing)</td><td>Your messages (voice input is sent as transcribed text), and the records needed to answer (meals, body composition, goals, estimated calories burned, what the App remembers about you, etc.)</td><td>Conversation replies and suggestions. Under Anthropic's Commercial Terms, data sent through the API is not used to train its models, and Anthropic deletes it within 30 days, except when kept to investigate usage-policy violations or as required by law</td><td>United States</td></tr>
 <tr><td>RevenueCat, Inc. — subscription management and analytics</td><td>Purchase history (product, purchase and renewal dates, expiry, refunds); the App's user identifier; the attribution token that Apple issues on the device to show which ad led to the install, and the attribution result obtained with it (ad campaign, ad group, keyword, etc.); and device information that RevenueCat's SDK sends automatically (device model, OS, language, store country, app version, and the identifier for vendors, IDFV). We do not send the advertising identifier (IDFA). The IDFV is not used to track you for advertising; RevenueCat uses it to identify subscribers. The App does not ask for tracking permission (ATT), but the SDK may send the permission status value</td><td>Handle subscription purchases, restoring and status in the App, and measure and analyze how our own Apple Ads perform (which ad or keyword led to a trial or purchase). RevenueCat acts on our behalf. Your meals, health data and conversations are not sent</td><td>United States. RevenueCat uses sub-processors such as AWS (listed in its data processing agreement)</td></tr>
 <tr><td>Apple Inc. — Sign in with Apple, App Store</td><td>Sign-in and subscription information</td><td>Sign-in and payments (Apple's own privacy policy applies)</td><td>—</td></tr>
 <tr><td>Google LLC — Google Sign-In</td><td>Sign-in information</td><td>Sign-in (Google's own privacy policy applies)</td><td>—</td></tr>
 </table>
 <p>We do not sell, rent or share your personal information with data brokers or for cross-context behavioral advertising. We may disclose information if required by law.</p>
+<h2>5A. What our AI providers keep</h2>
+<p>The providers in Section 5 that receive your messages, records, photos or voice (Google Gemini, Anthropic Claude, OpenAI) handle what we send them as follows. We use their paid API services. This table is taken from each provider's own terms and documentation (checked December 19, 2026), which may change.</p>
+<table>
+<tr><th>Provider</th><th>How long it keeps what we send</th><th>Used to train its models?</th></tr>
+<tr><td>Google (Gemini API)</td><td>For a limited period, only to detect and prevent abuse. Google does not state the number of days in its terms</td><td>No. Google says it does not use prompts or responses from paid services to improve its products</td></tr>
+<tr><td>Anthropic (Claude API)</td><td>Deleted automatically within 30 days of receipt or generation, except where kept for usage-policy enforcement or required by law</td><td>No. Anthropic's Commercial Terms say it may not train models on customer content</td></tr>
+<tr><td>OpenAI (transcription API)</td><td>Abuse-monitoring logs are kept for up to 30 days, unless the law requires longer</td><td>No. OpenAI says data sent to its API is not used to train its models unless a customer opts in, and we have not opted in</td></tr>
+</table>
+<ul>
+<li><strong>Deleting it</strong>: you cannot delete a provider's temporary copy yourself; it expires on the schedule above. What we store on our own servers (Supabase) is deleted when you delete your account (Section 7). We do not store meal or nutrition-label photos on our servers.</li>
+<li><strong>Where the AI providers process it</strong>: mainly in the United States (Section 6). Our own records are stored in Japan.</li>
+<li><strong>What we send, by purpose</strong>: Google Gemini structures your records, reads meal photos and nutrition labels, looks up packaged foods and organizes what the App remembers; Anthropic Claude writes conversation replies; OpenAI transcribes voice input. Each receives only what that purpose needs (Section 5).</li>
+<li>The consent screen shows this in short form. You consent to it as part of "Health data processing" and "Sending data to AI providers" (Section 4). Remembering things from your conversations (Section 3A) is part of the same consent, with no separate checkbox; you can see, delete or turn it off in Settings → "Remembered from chats".</li>
+</ul>
 <h2>6. International transfers</h2>
 <p>We are based in Japan and store your data in Japan. The European Commission and the UK have recognized Japan as providing an adequate level of protection, so transfers from the EU or UK to Japan rely on those adequacy decisions. When the AI providers and RevenueCat process data in the United States (RevenueCat also uses United States sub-processors listed in its data processing agreement), the transfer relies on the providers' data processing terms, which include standard contractual clauses (and the UK International Data Transfer Addendum for UK data) or, where the provider is certified, the EU-U.S. Data Privacy Framework and its UK Extension.</p>
 <p>If you are in Canada or Australia, your information will be processed in Japan and the United States, whose laws may differ from yours. We remain responsible for your information and take reasonable steps to make sure our service providers protect it. Contact us if you would like more information about these transfers.</p>
@@ -176,13 +191,15 @@
 <h3>Revision history</h3>
 <ul>
 <li>December 29, 2026: We clarified that deleted data may remain in encrypted backups for up to 30 days before it is deleted (Section 7; added to the Japanese version, reworded in English).</li>
+<li>December 19, 2026: We made the consent screen clearer and added Section 5A on what our AI providers (Google, Anthropic, OpenAI) keep, whether they train on your data, and how long. We also removed the specific "55 days" figure for Google because Google's terms do not state a number of days. We did not change how your data flows.</li>
+<li>December 5, 2026: We named the person in charge of protecting personal information, for users in Quebec (Section 1), and clarified who operates the App.</li>
 <li>December 5, 2026: We described how we analyze conversations, meal records and what the App remembers, after pseudonymizing them, to improve the App — for users in Japan only (Sections 2(6), 3 and 3A). We added which setup screens you reach to the usage events (Section 2(6)).</li>
 <li>December 2, 2026: We added the usage events that show how people move through the App (Sections 2(6) and 3).</li>
 <li>November 29, 2026: We added what the App remembers from your conversations (Section 3A), logging with photos and barcodes, and sending feedback.</li>
 </ul>
 <h2>14. Contact</h2>
 <ul>
-<li>MeeCal operations office</li>
+<li>Yusuke Kominami (the seller of the App on the App Store)</li>
 <li>support@meecal.app</li>
 </ul>
 
